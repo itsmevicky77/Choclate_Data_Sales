@@ -1,0 +1,19 @@
+{
+    "Model": "Random Forest Regressor",
+    "Target": "Amount",
+    "Training Rows": 155803,
+    "Features": [
+        "Boxes_Shipped",
+        "Price_per_Box",
+        "Marketing_Spend",
+        "Discount_Pct",
+        "Product",
+        "Country",
+        "Channel",
+        "Month",
+        "Quarter"
+    ],
+    "R2 Score": 0.9051,
+    "MAE": 37.52,
+    "RMSE": 113.87
+}
